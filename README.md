@@ -12,6 +12,8 @@ A tiny GPT-style transformer, built from scratch in NumPy, that you can watch wo
 
 You can also download [`transformer_steps.html`](transformer_steps.html), [`training_steps.html`](training_steps.html) or [`inference_steps.html`](inference_steps.html) and open it in any browser.
 
+**Next:** the same machinery for images, in a separate repository: [**Vision Transformer, step by step**](https://github.com/mntalha/vision-transformer-step-by-step), with classification, object detection and segmentation.
+
 ![The decoder-only transformer in this repository, with the Python name of every intermediate table](images/architecture.png)
 
 ## Contents
@@ -499,3 +501,4 @@ flowchart LR
 - Brown et al., 2020, [*Language Models are Few-Shot Learners*](https://arxiv.org/abs/2005.14165): GPT-3.
 - Shazeer, 2019, [*Fast Transformer Decoding: One Write-Head is All You Need*](https://arxiv.org/abs/1911.02150): multi-query attention, a smaller KV cache.
 - Ainslie et al., 2023, [*GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints*](https://arxiv.org/abs/2305.13245): grouped-query attention.
+- The companion repository, [*Vision Transformer, step by step*](https://github.com/mntalha/vision-transformer-step-by-step): the same blocks reading images, for classification, detection and segmentation.
